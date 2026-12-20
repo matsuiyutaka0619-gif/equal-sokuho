@@ -1,10 +1,196 @@
 {
-  "updatedAt": "2026-12-19T21:16:08.041Z",
+  "updatedAt": "2026-12-20T04:58:06.368Z",
   "articles": [
     {
-      "id": "article-2005816481",
+      "id": "article-665561724",
+      "title": "【掲載情報】「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏 - ＝LOVE Official Fan Club",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tZG8yVjN3U2dLcUxCbEJ4LUFob00tU2h2VGZnOGhjRVRsVHRsU2tKdEs2YWp0UWdMY1pzSlE0M09hdl9xbldOYWxPX1Rtdy1E?oc=5",
+      "summary": "【掲載情報】「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏 ＝LOVE Official Fan Club",
+      "sourceId": "google-news-equal-love",
+      "sourceName": "Googleニュース: =LOVE",
+      "publishedAt": "2026-12-20T04:03:33.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "equal-love",
+        "media"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "=LOVE",
+        "テレビ・メディア"
+      ],
+      "people": [
+        "=LOVE",
+        "音嶋莉沙",
+        "齋藤樹愛羅",
+        "諸橋沙夏"
+      ],
+      "personIds": [
+        "equal-love",
+        "otoshima-risa",
+        "saito-kiara",
+        "morohashi-sana"
+      ],
+      "groupLabels": [
+        "=LOVE",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [
+        "音嶋莉沙",
+        "齋藤樹愛羅",
+        "諸橋沙夏"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-1653511054",
+      "title": "＜さんまのまんまSP＞仲野太賀や杉咲花などゲスト一挙発表 初登場の＝LOVE「バラエティーの極意を教えてもらいました(笑)」 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WREx2M0M1OF9BOVc5QnBUVjg2QzZjZmpYcnk5ZmNKS19rWm1YZHBFWm1MempJeFg3a2ZNUzZ0bldfY0hxRXFRUTVVS09vM19VNDZjOVFiWmpQNTRZU3NCWERqWENtQTFJd016RTFfNG4wd1B3YklfMWFqOV9iZnc?oc=5",
+      "summary": "＜さんまのまんまSP＞仲野太賀や杉咲花などゲスト一挙発表 初登場の＝LOVE「バラエティーの極意を教えてもらいました(笑)」 Yahoo!ニュース",
+      "sourceId": "google-news-equal-love",
+      "sourceName": "Googleニュース: =LOVE",
+      "publishedAt": "2026-12-19T22:03:28.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "equal-love"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "=LOVE"
+      ],
+      "people": [
+        "=LOVE"
+      ],
+      "personIds": [
+        "equal-love"
+      ],
+      "groupLabels": [
+        "=LOVE",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-782284588",
+      "title": "【2026FNS歌謡祭】相葉雅紀、≠ME櫻井ももの“ツインテールアタック”で子犬に「わんわん、がぉー！」 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBseTJlTkEzS1ZndHMzSDVwXzc3N3IwODhNZF9sMktxcm9TVkU0SElBZmhKVTJHWm9aQWtEWEdaZHhOc0kxVXlRemZ3V3VQSGUxaW1MTHBFSjVtWGRs?oc=5",
+      "summary": "【2026FNS歌謡祭】相葉雅紀、≠ME櫻井ももの“ツインテールアタック”で子犬に「わんわん、がぉー！」 山陽新聞",
+      "sourceId": "google-news-not-equal-me",
+      "sourceName": "Googleニュース: ≠ME",
+      "publishedAt": "2026-12-19T21:45:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "not-equal-me"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "≠ME"
+      ],
+      "people": [
+        "≠ME",
+        "櫻井もも"
+      ],
+      "personIds": [
+        "not-equal-me",
+        "sakurai-momo"
+      ],
+      "groupLabels": [
+        "≠ME",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [
+        "櫻井もも"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-217678249",
+      "title": "≠ME、新メンバー3人が長所をアピール まさかの回答に指原Pもツッコミ「それでは選んでない（笑）」 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FOG9pc0Voay1YT2oxOVpZZ3RxVHhUNFMzOE9UOUg5bnJyOE1Ob0xURGpCcHJ5UVlJZU8wbDBTaFhqZThuQWZsODJpb2FGMzVkblUyeHMzaG1IblY1UUE?oc=5",
+      "summary": "≠ME、新メンバー3人が長所をアピール まさかの回答に指原Pもツッコミ「それでは選んでない（笑）」 山陽新聞",
+      "sourceId": "google-news-not-equal-me",
+      "sourceName": "Googleニュース: ≠ME",
+      "publishedAt": "2026-12-19T21:33:45.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "not-equal-me"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "≠ME"
+      ],
+      "people": [
+        "≠ME"
+      ],
+      "personIds": [
+        "not-equal-me"
+      ],
+      "groupLabels": [
+        "≠ME",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-182728010",
+      "title": "≠MEももきゅん、オーディションで見せた“マジな表情”が話題に「誠意とリスペクトを持って」 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeVB2OG0zeEo2RFdQVVJ4cXJ5QXlSUVR4RHlFTDZHRHJ0X2tPOW02R2YyejdPUllhOVhmeUJtbzI5U3dMRlNsQlB5TVJZX1g1dFhIUkN1dWFCRkNEalp4NjBQQQ?oc=5",
+      "summary": "≠MEももきゅん、オーディションで見せた“マジな表情”が話題に「誠意とリスペクトを持って」 山陽新聞",
+      "sourceId": "google-news-not-equal-me",
+      "sourceName": "Googleニュース: ≠ME",
+      "publishedAt": "2026-12-19T20:03:45.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "not-equal-me"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "≠ME"
+      ],
+      "people": [
+        "≠ME"
+      ],
+      "personIds": [
+        "not-equal-me"
+      ],
+      "groupLabels": [
+        "≠ME",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-1060657280",
       "title": "＝LOVE『さんまのまんま』初登場 指原への信頼明かす | スマートニュース - SmartNews",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPVVZhaHBPOEhGMy1xbmZranV4VTlqUmpxSVhET3M3NXl0S1RpUjExWnNoRTJhWWZkQkMwR0ppY3U5S1QzLTE5Ym1WeG8yb2l3cllhSGQ1SWhVTGxyVHAyM2hUbTRtd0k1Wmk4VnNrWjN6bFBSREJhZklacHpvaGZ3ODJDYjltRF9RaXZTaUppTDQzbHBEMG1NUzVuR1Y0LXEwdXhIZEtfSjFNYW5tdlE5ZzhOcl92ZGhTS2F0SnduRWpOb3ZhdzREd0RmdmtEbWhqaG56Q2laQ3RQWnZwdy1uNDc2SVlWVGM2OVdwcGFMbUFqMjY0T0tCRUMzTllwTXV1c0REeWZESEhGb3g3SVhQZk91Wm4zNEpOdWZEbmQ3OHp0SDYzMjdLTlhiamg5WnNlLXhmT05FUDM0MkVNaWZiWVpPSEtDUDllUTNvcnZXSFBOX0RDMWxmcGFfMktXd3dBZWlRWlhZZDVCenNWTGZPQ0ZNZmJCQk93WUl1RnNzRElJbWJD?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wYXV2U0diRy1ySTEwTU5JT09LQjItOHU2RjlrcEJQMXllY3BPbGxvcTlhcVViVDJDcnpkcHNYX2NGQ3pSZEloZG1ESFQyUG9pOHkxV2VsQTA5Ulg0WWp0N0tBREhxcHZyY1E?oc=5",
       "summary": "＝LOVE『さんまのまんま』初登場 指原への信頼明かす | スマートニュース SmartNews",
       "sourceId": "google-news-equal-love",
       "sourceName": "Googleニュース: =LOVE",
@@ -33,43 +219,6 @@
       ],
       "statusLabels": [
         "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-2011937857",
-      "title": "二宮和也MC『クイズ＄ミリオネア』指原莉乃が挑戦者に 1000万円獲得で「アイドル専用の練習部屋を作りたい」【コメントあり】 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNzNTN0h0VlZhYWNOTy0yaUdCa1lNV2ZGNjRjdnhmcUk0eklzTmxQN21TejVRcDl6aHc4SDE5ZE8tX2xHT0hiLUc1a25LUmREQVVBcUhJdU4wNTNBdGFadDJHREl5bGVyQ0dRdTZEMA?oc=5",
-      "summary": "二宮和也MC『クイズ＄ミリオネア』指原莉乃が挑戦者に 1000万円獲得で「アイドル専用の練習部屋を作りたい」【コメントあり】 山陽新聞",
-      "sourceId": "google-news-sashihara",
-      "sourceName": "Googleニュース: 指原莉乃",
-      "publishedAt": "2026-12-19T15:45:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "sashihara-rino"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "people": [
-        "指原莉乃"
-      ],
-      "personIds": [
-        "sashihara-rino"
-      ],
-      "groupLabels": [
-        "プロデューサー",
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "memberNames": [
-        "指原莉乃"
-      ],
-      "statuses": [
-        "producer"
-      ],
-      "statusLabels": [
-        "プロデューサー"
       ]
     },
     {
@@ -107,43 +256,6 @@
       ]
     },
     {
-      "id": "article-2064396759",
-      "title": "指原莉乃、“持病”告白「私、結構体調悪くって…（笑）」「頓服薬がいっぱい」 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFRHVsZzlteTJtb1htWTgyN2JmMmxYaDhPY0dWZnRHSUd4VVFRMFRxdHdjS2ZVSWVvaUo0TUthWEJ3dno4NWFMeXkzc3hBMFp0dXl4RFZNdUlzU3lMWFhPV3J0a0hBSnI2Uko2SWFvSWZqOFl3?oc=5",
-      "summary": "指原莉乃、“持病”告白「私、結構体調悪くって…（笑）」「頓服薬がいっぱい」 山陽新聞",
-      "sourceId": "google-news-sashihara",
-      "sourceName": "Googleニュース: 指原莉乃",
-      "publishedAt": "2026-12-19T15:02:29.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "sashihara-rino"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "people": [
-        "指原莉乃"
-      ],
-      "personIds": [
-        "sashihara-rino"
-      ],
-      "groupLabels": [
-        "プロデューサー",
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "memberNames": [
-        "指原莉乃"
-      ],
-      "statuses": [
-        "producer"
-      ],
-      "statusLabels": [
-        "プロデューサー"
-      ]
-    },
-    {
       "id": "article-1221541137",
       "title": "AKBの青色の衣装🩵#akb48 #アイドル #ノイミー さん #君の青に成る #fyp | TikTok - Howl.link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92Mzl3T0dlZmwwbEp4eVVLMm9RRXBjYzVzWnNvTnk5REpYMS14OGNiSVBRcGlkSFdwcnA4?oc=5",
@@ -176,55 +288,11 @@
     },
     {
       "id": "article-682599262",
-      "title": "【「＝LOVE」が紅白初出場と曲目決定で話題】大ヒットを連発する元AKB48・指原莉乃と経営の神様・稲盛和夫に共通する「商いの基本」 | Lifestyle Analysis - ダイヤモンド・オンライン",
+      "title": "【「＝LOVE」が紅白初出場と曲目決定で話題】大ヒットを連発する元AKB48・指原莉乃と経営の神様・稲盛和夫に共通する「商いの基本」 - ダイヤモンド・オンライン",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsSDhyTzkzVGdPRU50Q05YOTdKUHZNQmZ3Q1B6NlI0NHd4NURhMkQ0QjJKQ256Q2ZKcHBSYUFPTHdpRDJqRVB1d3N4VFY?oc=5",
-      "summary": "【「＝LOVE」が紅白初出場と曲目決定で話題】大ヒットを連発する元AKB48・指原莉乃と経営の神様・稲盛和夫に共通する「商いの基本」 | Lifestyle Analysis ダイヤモンド・オンライン",
+      "summary": "【「＝LOVE」が紅白初出場と曲目決定で話題】大ヒットを連発する元AKB48・指原莉乃と経営の神様・稲盛和夫に共通する「商いの基本」 ダイヤモンド・オンライン",
       "sourceId": "google-news-equal-love",
       "sourceName": "Googleニュース: =LOVE",
-      "publishedAt": "2026-12-19T10:05:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "equal-love",
-        "sashihara-rino"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "=LOVE",
-        "指原莉乃"
-      ],
-      "people": [
-        "=LOVE",
-        "指原莉乃"
-      ],
-      "personIds": [
-        "equal-love",
-        "sashihara-rino"
-      ],
-      "groupLabels": [
-        "=LOVE",
-        "プロデューサー",
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "memberNames": [
-        "指原莉乃"
-      ],
-      "statuses": [
-        "active",
-        "producer"
-      ],
-      "statusLabels": [
-        "所属アイドル",
-        "プロデューサー"
-      ]
-    },
-    {
-      "id": "article-5603390",
-      "title": "【「＝LOVE」が紅白初出場と曲目決定で話題】大ヒットを連発する元AKB48・指原莉乃と経営の神様・稲盛和夫に共通する「商いの基本」 - ダイヤモンド・オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ITG5VMWhIdl9oeERkT0JHQi1yZ3M4NGM3bXhWT2QyTFBHMXVFdzRhS2lZVDVKcTB0bmdyN2tiZTJvQTNaZUw0S2k0dHhSQ0tkOWF4TENB?oc=5",
-      "summary": "【「＝LOVE」が紅白初出場と曲目決定で話題】大ヒットを連発する元AKB48・指原莉乃と経営の神様・稲盛和夫に共通する「商いの基本」 ダイヤモンド・オンライン",
-      "sourceId": "google-news-sashihara",
-      "sourceName": "Googleニュース: 指原莉乃",
       "publishedAt": "2026-12-19T10:05:00.000Z",
       "categories": [
         "ikonoi-joy",
@@ -438,6 +506,42 @@
       ]
     },
     {
+      "id": "article-1218516560",
+      "title": "明石家さんま、＝LOVEと初対面で驚き「全員指原に見える」 杉咲花＆土屋太鳳が着物姿で『さんまのまんま』出演 - ENCOUNT",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RZHpUWGdtZXE2cUlwUU9SQVhJQnlhU0NZanlmR0JEb2U3eDJhSVhzZjdQVHV6SHNNeGpPeE1XMFJHdXpEOGxkTG5DNllwVWNa?oc=5",
+      "summary": "明石家さんま、＝LOVEと初対面で驚き「全員指原に見える」 杉咲花＆土屋太鳳が着物姿で『さんまのまんま』出演 ENCOUNT",
+      "sourceId": "google-news-equal-love",
+      "sourceName": "Googleニュース: =LOVE",
+      "publishedAt": "2026-12-19T08:01:48.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "equal-love",
+        "media"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "=LOVE",
+        "テレビ・メディア"
+      ],
+      "people": [
+        "=LOVE"
+      ],
+      "personIds": [
+        "equal-love"
+      ],
+      "groupLabels": [
+        "=LOVE",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
       "id": "article-1301977921",
       "title": "『さんまのまんま』新春SPゲスト発表、＝LOVE 佐々木舞香が“憧れの人”と初対面に涙…岡田准一、仲野太賀、ダイアン津田ら登場 - https://miyoca.jp/",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqbERmdm9pMTluYlk1MGZJODBUT3VTS1k2VDh5Z25RakFUeWw4UDdCMlZma2p1THVzbXZXQW9tbWFaNnhu?oc=5",
@@ -544,6 +648,42 @@
       "memberNames": [
         "佐々木舞香"
       ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-601480299",
+      "title": "岡田准一・仲野太賀ら出演の『さんまのまんま』新春SP 紅白初出場の＝LOVEからコメント到着（クランクイン！） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45Qi1vZUZYaE1HU1ZMV3RyeTdQSEtQZy1PdWt1NW5GLXZiR3VVOC1vcF90NE5UNlIxandmYWtaSXZMTGdEUnE4LUFQQzV5UXNJckV6eUQ4MF8teC1uSEVXdTVKaTBhbHkzSXp5NXRaQkVSX3FKVTd2anNXdHV0YUE?oc=5",
+      "summary": "岡田准一・仲野太賀ら出演の『さんまのまんま』新春SP 紅白初出場の＝LOVEからコメント到着（クランクイン！） Yahoo!ニュース",
+      "sourceId": "google-news-equal-love",
+      "sourceName": "Googleニュース: =LOVE",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "equal-love",
+        "media"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "=LOVE",
+        "テレビ・メディア"
+      ],
+      "people": [
+        "=LOVE"
+      ],
+      "personIds": [
+        "equal-love"
+      ],
+      "groupLabels": [
+        "=LOVE",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [],
       "statuses": [
         "active"
       ],
@@ -839,6 +979,43 @@
       ]
     },
     {
+      "id": "article-1214991475",
+      "title": "二宮和也MC『クイズ＄ミリオネア』指原莉乃が挑戦者に 1000万円獲得で「アイドル専用の練習部屋を作りたい」【コメントあり】 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1M0FWejBPUnRReXVCZzZOZ1ZTQzN2aEhhTjE2MUNmaDhSOE9OZGdQY3JCcHZRX3lVSDFzQ0JQUGlJaTZqYUlKSTF4ZjZ3dkQ4UmwtWFdPc2hqRU1f?oc=5",
+      "summary": "二宮和也MC『クイズ＄ミリオネア』指原莉乃が挑戦者に 1000万円獲得で「アイドル専用の練習部屋を作りたい」【コメントあり】 山陽新聞",
+      "sourceId": "google-news-sashihara",
+      "sourceName": "Googleニュース: 指原莉乃",
+      "publishedAt": "2026-12-18T18:00:47.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "sashihara-rino"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "people": [
+        "指原莉乃"
+      ],
+      "personIds": [
+        "sashihara-rino"
+      ],
+      "groupLabels": [
+        "プロデューサー",
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "memberNames": [
+        "指原莉乃"
+      ],
+      "statuses": [
+        "producer"
+      ],
+      "statusLabels": [
+        "プロデューサー"
+      ]
+    },
+    {
       "id": "article-320015748",
       "title": "＝LOVE『恋、はじめました。』コンサート音源 LINE MUSICキャンペーン実施決定！ - ＝LOVE Official Fan Club",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GVmVoQThoR2R1RktOUW9rTDNERlN4U25rTkVTN2U4VDJ6RmdzMkZoeHJib3hrUGhjUXJCU3RpMkhmU2ZXYmNRQ2g5a0xnTmRDRzdCaw?oc=5",
@@ -979,13 +1156,13 @@
       ]
     },
     {
-      "id": "article-995722184",
-      "title": "「これはずっと見ていられる……」＝LOVE・大谷映美里「みりにゃになでなで」ご褒美動画 ネットでれでれ「素敵お姉様すぎてときめき止まらない」「特効薬すぎる」 - 中日新聞Web",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qOUFqRVJiZXF5VHFzOWxrTGplakRlUU9SVzFCYWpyV2NQVUg1LVJ5Z2xUdUo2V3FkRFJ6VUlZVklYdmh0dEhkbXVNUGFHZXFpYUNaVw?oc=5",
-      "summary": "「これはずっと見ていられる……」＝LOVE・大谷映美里「みりにゃになでなで」ご褒美動画 ネットでれでれ「素敵お姉様すぎてときめき止まらない」「特効薬すぎる」 中日新聞Web",
+      "id": "article-175164379",
+      "title": "＝LOVEメンバー、制服風ショットで美脚際立つ「青春感すごい」「可愛さレベチ」と反響 - モデルプレス",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10SUI1VEJlbGsxaS1XcUtVQjBFMldWNUNGVnpnS3ZpRWJmZEtJTHB4QjM1eTdNQTczZHJBVlZhVmk2M3F5S0lBdjVoWdIBR0FVX3lxTE9NUE02UjNoRWJtSEh3MnY2R2lTOWVRb1d2WW56LW5zdkFIeUZVeWtBdENpcFRBekxycmkxd1dyUmJYdHZEbDdn?oc=5",
+      "summary": "＝LOVEメンバー、制服風ショットで美脚際立つ「青春感すごい」「可愛さレベチ」と反響 モデルプレス",
       "sourceId": "google-news-equal-love",
       "sourceName": "Googleニュース: =LOVE",
-      "publishedAt": "2026-12-18T06:29:32.000Z",
+      "publishedAt": "2026-12-18T04:10:04.000Z",
       "categories": [
         "ikonoi-joy",
         "equal-love"
@@ -995,20 +1172,16 @@
         "=LOVE"
       ],
       "people": [
-        "=LOVE",
-        "大谷映美里"
+        "=LOVE"
       ],
       "personIds": [
-        "equal-love",
-        "otani-emiri"
+        "equal-love"
       ],
       "groupLabels": [
         "=LOVE",
         "イコノイジョイ全体"
       ],
-      "memberNames": [
-        "大谷映美里"
-      ],
+      "memberNames": [],
       "statuses": [
         "active"
       ],
@@ -1017,13 +1190,13 @@
       ]
     },
     {
-      "id": "article-175164379",
-      "title": "＝LOVEメンバー、制服風ショットで美脚際立つ「青春感すごい」「可愛さレベチ」と反響 - モデルプレス",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10SUI1VEJlbGsxaS1XcUtVQjBFMldWNUNGVnpnS3ZpRWJmZEtJTHB4QjM1eTdNQTczZHJBVlZhVmk2M3F5S0lBdjVoWdIBR0FVX3lxTE9NUE02UjNoRWJtSEh3MnY2R2lTOWVRb1d2WW56LW5zdkFIeUZVeWtBdENpcFRBekxycmkxd1dyUmJYdHZEbDdn?oc=5",
-      "summary": "＝LOVEメンバー、制服風ショットで美脚際立つ「青春感すごい」「可愛さレベチ」と反響 モデルプレス",
+      "id": "article-22384111",
+      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 三井アウトレットパーク・ららぽーとコラボレーション詳細のお知らせ - ＝LOVE Official Fan Club",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKYjZaTGlpOHhaZmlzZERJX2xFY2EyX1YtUllRdEVTTnlIZ2drOFdJX2Y2UFFnRk03RDBnUDMyVGJJVUVIcVB4c01SbF9td0Ux?oc=5",
+      "summary": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 三井アウトレットパーク・ららぽーとコラボレーション詳細のお知らせ ＝LOVE Official Fan Club",
       "sourceId": "google-news-equal-love",
       "sourceName": "Googleニュース: =LOVE",
-      "publishedAt": "2026-12-18T04:10:04.000Z",
+      "publishedAt": "2026-12-18T03:43:58.000Z",
       "categories": [
         "ikonoi-joy",
         "equal-love"
@@ -1077,6 +1250,44 @@
         "イコノイジョイ全体"
       ],
       "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-1218073294",
+      "title": "≠ME 櫻 井 も も が 『Merveille』 初 登 場！ フ リ ル × リ ボ ン × ピ ン ク で、 ⽢ く、 キュー ト な 世 界 を 表 現 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ENnpYM1I4OWZCSGpHWW9KcnpRcWQxM2ZSWWxuWXgzbDVpNGdlOGtmTXZNUTM4T0FMcW1zT1JEOUxTVmlKM0NXS1hkckwxdl9yT0x2amFRNnhsbUhselQzTGEtZGlPVTN2?oc=5",
+      "summary": "≠ME 櫻 井 も も が 『Merveille』 初 登 場！ フ リ ル × リ ボ ン × ピ ン ク で、 ⽢ く、 キュー ト な 世 界 を 表 現 ニコニコニュース",
+      "sourceId": "google-news-not-equal-me",
+      "sourceName": "Googleニュース: ≠ME",
+      "publishedAt": "2026-12-18T01:15:40.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "not-equal-me"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "≠ME"
+      ],
+      "people": [
+        "≠ME",
+        "櫻井もも"
+      ],
+      "personIds": [
+        "not-equal-me",
+        "sakurai-momo"
+      ],
+      "groupLabels": [
+        "≠ME",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [
+        "櫻井もも"
+      ],
       "statuses": [
         "active"
       ],
@@ -1223,6 +1434,40 @@
       ]
     },
     {
+      "id": "article-86751609",
+      "title": "個人87連勝中のGACKT、＝LOVEらが登場！ 『格付けチェック』2027正月SP、元日放送（クランクイン！） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41Q3RYdzFnelBoSmdudTNsODhQeGtvNDZiSlgtR3lSM0kxMGRzb05pMWkzeUxCVkJ3UjNfQnpWRHB2UEpNa2RRam5jZ2pib0RSZTllV2JXQkVpMDdnbFZ0cWdaQmVtS1hFam9hYy1ZR2Q0Tk42RUk0UjZRanluNEk?oc=5",
+      "summary": "個人87連勝中のGACKT、＝LOVEらが登場！ 『格付けチェック』2027正月SP、元日放送（クランクイン！） Yahoo!ニュース",
+      "sourceId": "google-news-equal-love",
+      "sourceName": "Googleニュース: =LOVE",
+      "publishedAt": "2026-12-17T20:00:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "equal-love"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "=LOVE"
+      ],
+      "people": [
+        "=LOVE"
+      ],
+      "personIds": [
+        "equal-love"
+      ],
+      "groupLabels": [
+        "=LOVE",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
       "id": "article-1683247773",
       "title": "「差し入れがハンパない」指原莉乃、新幹線で足止めされた“後輩アイドル”へ送った【粋な贈り物】とは？「辛いだろうなと思って」 - TRILL",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41d1JtM3RDcEYtVk5nR3hEeE1mNEFfNUVpbzNpbHZUMEpmekY0NkhiLTM1Qy12UWxiQ1F2U3BMeFNrazhObjlIYzB6OGxDbHM?oc=5",
@@ -1326,6 +1571,43 @@
       ],
       "statusLabels": [
         "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-652495993",
+      "title": "指原莉乃、“持病”告白「私、結構体調悪くって…（笑）」「頓服薬がいっぱい」 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3NvLTVIYkJCSUppN3AyNW5wMGpOZHRaZGNJYXNZR0MtcEVad3hjb0R4UDVxV0NQNzBTZ01YbGdkc0UwckRNRHRLdU5kU2dlNktnaFdleHNsaEwwWmVicmNIX0J6SWw0UWxVTm9ianNpMWswdHF0V0Y2MnV1OUdmdlB2enhlbGRJM3c?oc=5",
+      "summary": "指原莉乃、“持病”告白「私、結構体調悪くって…（笑）」「頓服薬がいっぱい」 山陽新聞",
+      "sourceId": "google-news-sashihara",
+      "sourceName": "Googleニュース: 指原莉乃",
+      "publishedAt": "2026-12-17T17:33:30.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "sashihara-rino"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "people": [
+        "指原莉乃"
+      ],
+      "personIds": [
+        "sashihara-rino"
+      ],
+      "groupLabels": [
+        "プロデューサー",
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "memberNames": [
+        "指原莉乃"
+      ],
+      "statuses": [
+        "producer"
+      ],
+      "statusLabels": [
+        "プロデューサー"
       ]
     },
     {
@@ -1493,31 +1775,29 @@
       ]
     },
     {
-      "id": "article-1264852282",
-      "title": "『美的』2月号は＝LOVEの表紙が目印♡ 超豪華付録＆見どころを徹底解説！｜上西星来・NEWSの表紙も見逃せない！ - 美的.com",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fRFEtQXAxWHI4d0lCeTlhcTY4YjU4QzlnaXBKTzBLN2Rua0g0VU44d2pzbGRKb1NvNW5uWDVpNnNLazZwQVE?oc=5",
-      "summary": "『美的』2月号は＝LOVEの表紙が目印♡ 超豪華付録＆見どころを徹底解説！｜上西星来・NEWSの表紙も見逃せない！ 美的.com",
-      "sourceId": "google-news-equal-love",
-      "sourceName": "Googleニュース: =LOVE",
-      "publishedAt": "2026-12-17T04:04:56.000Z",
+      "id": "article-66534663",
+      "title": "≒JOY、CDTVで夏曲をクリスマス仕様に！「サマーツインテール」冬バージョンを生歌唱 - WWSチャンネル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzZFU3TmgtbUJKcklxY2tuZEg1NnR2aUtRUnhPaGcxVnU5N2syYTh6ZjBUOC1PdVZObUFLTjJobFBBY3lCWl9jZ2k2RDBvT0pQcU5MencxV0hmQQ?oc=5",
+      "summary": "≒JOY、CDTVで夏曲をクリスマス仕様に！「サマーツインテール」冬バージョンを生歌唱 WWSチャンネル",
+      "sourceId": "google-news-nearly-equal-joy",
+      "sourceName": "Googleニュース: ≒JOY",
+      "publishedAt": "2026-12-17T09:03:04.000Z",
       "categories": [
         "ikonoi-joy",
-        "equal-love",
-        "media"
+        "nearly-equal-joy"
       ],
       "categoryLabels": [
         "イコノイジョイ全体",
-        "=LOVE",
-        "テレビ・メディア"
+        "≒JOY"
       ],
       "people": [
-        "=LOVE"
+        "≒JOY"
       ],
       "personIds": [
-        "equal-love"
+        "nearly-equal-joy"
       ],
       "groupLabels": [
-        "=LOVE",
+        "≒JOY",
         "イコノイジョイ全体"
       ],
       "memberNames": [],
@@ -1704,6 +1984,51 @@
       ]
     },
     {
+      "id": "article-252140058",
+      "title": "≠ME・尾木波菜＆鈴木瞳美が「Maison de FLEUR」とコラボ！ライブグッズが入るトートバッグやバレッタ・キャップなど全6型を2026年12月16日20時EC先行・12月19日限定店舗発売（12月16日19時よりインスタライブも配信） - Scketto",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IMC1DUnRpNU1TWTNqQVZuYlI5dl8tRzdJMTlDbzBBUXczY05hMVdES1l6WGh2aXg4ZTVGUkhRcEExQlhfaHJNdUVqajJJeTg?oc=5",
+      "summary": "≠ME・尾木波菜＆鈴木瞳美が「Maison de FLEUR」とコラボ！ライブグッズが入るトートバッグやバレッタ・キャップなど全6型を2026年12月16日20時EC先行・12月19日限定店舗発売（12月16日19時よりインスタライブも配信...",
+      "sourceId": "google-news-not-equal-me",
+      "sourceName": "Googleニュース: ≠ME",
+      "publishedAt": "2026-12-16T06:39:01.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "not-equal-me",
+        "live-event",
+        "release"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "≠ME",
+        "ライブ・イベント",
+        "新曲・リリース"
+      ],
+      "people": [
+        "≠ME",
+        "尾木波菜",
+        "鈴木瞳美"
+      ],
+      "personIds": [
+        "not-equal-me",
+        "ogi-hana",
+        "suzuki-hitomi"
+      ],
+      "groupLabels": [
+        "≠ME",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [
+        "尾木波菜",
+        "鈴木瞳美"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
       "id": "article-1245803499",
       "title": "「控えめに言って神」イコラブ大谷映美里、サンタ衣装のゆるふわツインテールが「マジで可愛すぎる」「天才」 - スポーツ報知",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CYmhGR044ekhVd1JzbjJWenJnV1B0UFMxMHd2OUQxOG1mcFJ4aG9zcC1PeFRHWDRuemNxTWNSSTk3SDRxRUtJT0J6c1o4Vm82S2p4OWt1aHJKUW5Oalo0VlhB?oc=5",
@@ -1727,6 +2052,44 @@
       ],
       "groupLabels": [
         "=LOVE"
+      ],
+      "memberNames": [
+        "大谷映美里"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-397630195",
+      "title": "＝LOVE大谷映美里、メンバー4人で御堂筋イルミネーション「変装なしでオーラすごい」「輝いてる」 - モデルプレス",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92dXZTWEdyNnl5dzBISE90Mzd3X09SMER0RExzSWEwQmE1c2RIeDBVTk90TjlNeGFSUlIyTzNaTE5xUGxUbWhMeUpEd9IBR0FVX3lxTE81aTJEV29rTW85bFFzYUo5NHVuTmhDUU1qbzZjVk5mZ0RPR2JfMkRXVEFvTXBFcnBXcWtpTms1by03S05zdkdJ?oc=5",
+      "summary": "＝LOVE大谷映美里、メンバー4人で御堂筋イルミネーション「変装なしでオーラすごい」「輝いてる」 モデルプレス",
+      "sourceId": "google-news-ikonoi",
+      "sourceName": "Googleニュース: イコノイジョイ全体",
+      "publishedAt": "2026-12-16T05:48:37.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "equal-love"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "=LOVE"
+      ],
+      "people": [
+        "=LOVE",
+        "大谷映美里"
+      ],
+      "personIds": [
+        "equal-love",
+        "otani-emiri"
+      ],
+      "groupLabels": [
+        "=LOVE",
+        "イコノイジョイ全体"
       ],
       "memberNames": [
         "大谷映美里"
@@ -1859,6 +2222,44 @@
       ]
     },
     {
+      "id": "article-1682284880",
+      "title": "＝LOVE大谷映美里、ミニスカ×透けタイツで美脚際立つ「スタイル抜群」「可愛いと綺麗を両方兼ね備えてる」 - モデルプレス",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfaDlxR3pPXy12MHZfbW14b3hybE5jVzZCbFRzX3BhY0laelFBTkp1dC13VS14NlVmSldWSnJwamJiS3RCVmwzYmhDUdIBR0FVX3lxTE00TmxaeG9zMmVuejcxQno2a1NFNFJMVnJNRVRrZW5RMnR0RFVDc2lRNXV6bFVVRHg2N2k5eGR0a0xCN0lmSmUw?oc=5",
+      "summary": "＝LOVE大谷映美里、ミニスカ×透けタイツで美脚際立つ「スタイル抜群」「可愛いと綺麗を両方兼ね備えてる」 モデルプレス",
+      "sourceId": "google-news-ikonoi",
+      "sourceName": "Googleニュース: イコノイジョイ全体",
+      "publishedAt": "2026-12-15T10:17:42.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "equal-love"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "=LOVE"
+      ],
+      "people": [
+        "=LOVE",
+        "大谷映美里"
+      ],
+      "personIds": [
+        "equal-love",
+        "otani-emiri"
+      ],
+      "groupLabels": [
+        "=LOVE",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [
+        "大谷映美里"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
       "id": "article-723399641",
       "title": "『≠ME 蟹沢萌子のごほうびラジオ 新春SP』放送決定 - ニッポン放送企画書サイト",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13WDZSYlNHbTlyT0VDNFY2cFNxVmdQQ1EzSHFzZDZCaDdGZVJTclZsNWNxR2R3b19qUGhZdE16NlRUWUN4NDJqaC1Vc3V3S3fSAV9BVV95cUxPZk9BbTVoREZSSmc2RmY2NjZJbnJoRV9mTmRndG52R3N0LVFtMmM0X2d3eGZtak9vRS1mcFY3LU1oOXluYnk0MGhSNm9NWEc3bHVwR0VJOS1JaXY4Z3NPUQ?oc=5",
@@ -1953,40 +2354,6 @@
         "≒JOY",
         "ライブ・イベント",
         "テレビ・メディア"
-      ],
-      "people": [
-        "≒JOY"
-      ],
-      "personIds": [
-        "nearly-equal-joy"
-      ],
-      "groupLabels": [
-        "≒JOY",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-673957478",
-      "title": "【IRC 2027 S/S】乃木坂46、FRUITS ZIPPER、CUTIE STREET、≒JOY豪華アイドルグループが3月7日(日)代々木に集結！さらに高山一実がクリエイティブディレクターに就任 - 繊研新聞",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQV9kREdjUkpwc0NnZXRNUmVFN2xRQWJfNk81R3MzcGo1ODNOOVBXNV9oOEpnTnppSG94c0FYb29pUDIybGNHX28wcEtfWk5JTXM3RTFxQmU4N3lMSUxZQXdaT0pfcmRyZVZBX3lKWS1wUTVuT2RUenBXYlNkdlh5d0o2OXJ3WG1RbHljaUMyd0JxV2tQQ0FJTE1wQ3BBTldZWHc5eTV6a2lUb1d6TXc?oc=5",
-      "summary": "【IRC 2027 S/S】乃木坂46、FRUITS ZIPPER、CUTIE STREET、≒JOY豪華アイドルグループが3月7日(日)代々木に集結！さらに高山一実がクリエイティブディレクターに就任 繊研新聞",
-      "sourceId": "google-news-nearly-equal-joy",
-      "sourceName": "Googleニュース: ≒JOY",
-      "publishedAt": "2026-12-14T15:51:16.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "nearly-equal-joy"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≒JOY"
       ],
       "people": [
         "≒JOY"
@@ -2291,40 +2658,6 @@
       ]
     },
     {
-      "id": "article-225530156",
-      "title": "≠MEももきゅん、オーディションで見せた“マジな表情”が話題に「誠意とリスペクトを持って」 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UbW5kSlNWalNSX3ZVcVl3OHoyaHM2RVlmMlpKMlRET0tWT3V6X2ZLekJHM1lyYkhwbngtaW9NU2cycXRFQjNTci1sMnpMNVJfZEVVLVNJMG9QdEk?oc=5",
-      "summary": "≠MEももきゅん、オーディションで見せた“マジな表情”が話題に「誠意とリスペクトを持って」 山陽新聞",
-      "sourceId": "google-news-not-equal-me",
-      "sourceName": "Googleニュース: ≠ME",
-      "publishedAt": "2026-12-14T08:31:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME"
-      ],
-      "people": [
-        "≠ME"
-      ],
-      "personIds": [
-        "not-equal-me"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
       "id": "article-1519559621",
       "title": "指原莉乃、新メンバーオーディションは「すごく難しかった」 ≠ME東京ドームへの道筋に言及 - 山陽新聞",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMkxlckEzVUJqdkJUM3pYbHM2ZmdZSXEteTF4VTNOYnZtQkU2ZWxsWExJNEZnd2dod0dvNDFLMFloek83N2M1cjdSNHFWMnFDQi1KV1lxY0NZNFpkUTE4SEUxT3FMd2lWb3UyQjlhWUhyX1UydVZoTnpPRHB1dnk2b0tXVnlLUQ?oc=5",
@@ -2460,6 +2793,43 @@
       "title": "秋元康氏企画・監修『ゴールデンシェフ』1・3放送 MCはヒロミ＆指原莉乃（オリコン） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pV0NmaGZsVHE5TGxpb0FodHJ3RnNtcjNmQnJjYkpYNUcwUVIzMkpyT29GZW52dmw4SURCRC1CTzZTTXQyOWRlNFpPVm5RemFPX0RmbjZKM2tpWUVYT0pwUzU0bFdmTzg1Nkc1cnVWWF9pWjc5d2lNTWtReHVLeHc?oc=5",
       "summary": "秋元康氏企画・監修『ゴールデンシェフ』1・3放送 MCはヒロミ＆指原莉乃（オリコン） Yahoo!ニュース",
+      "sourceId": "google-news-sashihara",
+      "sourceName": "Googleニュース: 指原莉乃",
+      "publishedAt": "2026-12-13T21:15:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "sashihara-rino"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "people": [
+        "指原莉乃"
+      ],
+      "personIds": [
+        "sashihara-rino"
+      ],
+      "groupLabels": [
+        "プロデューサー",
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "memberNames": [
+        "指原莉乃"
+      ],
+      "statuses": [
+        "producer"
+      ],
+      "statusLabels": [
+        "プロデューサー"
+      ]
+    },
+    {
+      "id": "article-1713240340",
+      "title": "画像・写真 | 秋元康氏企画・監修『ゴールデンシェフ』1・3放送 MCはヒロミ＆指原莉乃 1枚目 - オリコンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6eDA4a3ZnNkgxWG44MGFNLVlNSVFRRHd6N0pJWUFNaVZrRkRqNkxKRnNzZncxaXpBdm9Ncll4NjJSQnZWVG5uWVA1VUY0OGRBeVkwWWxvMjVPZw?oc=5",
+      "summary": "画像・写真 | 秋元康氏企画・監修『ゴールデンシェフ』1・3放送 MCはヒロミ＆指原莉乃 1枚目 オリコンニュース",
       "sourceId": "google-news-sashihara",
       "sourceName": "Googleニュース: 指原莉乃",
       "publishedAt": "2026-12-13T21:15:00.000Z",
@@ -2642,43 +3012,6 @@
       ]
     },
     {
-      "id": "article-269485140",
-      "title": "指原莉乃、人気ドーナツ屋シェフの“初心者でも作れる”パンレシピに感動⇒「神すぎる」「パン作る人には有料級」 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9panpuSmhuU2k1Nl9pM2s1eTlYMmZmRHlMSmpTUnpVMWF0TlRwdmZ2dnBIRGNCVmJzVFhCOFpNel8wX21SNXA1R0I0VHJsZHNVclc3NmFhZ1p5ODhjZWRNTWo5NFQwQ3JBWHRHZkpZOUdmQm1Fd056alplcUlFUUU?oc=5",
-      "summary": "指原莉乃、人気ドーナツ屋シェフの“初心者でも作れる”パンレシピに感動⇒「神すぎる」「パン作る人には有料級」 Yahoo!ニュース",
-      "sourceId": "google-news-sashihara",
-      "sourceName": "Googleニュース: 指原莉乃",
-      "publishedAt": "2026-12-13T01:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "sashihara-rino"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "people": [
-        "指原莉乃"
-      ],
-      "personIds": [
-        "sashihara-rino"
-      ],
-      "groupLabels": [
-        "プロデューサー",
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "memberNames": [
-        "指原莉乃"
-      ],
-      "statuses": [
-        "producer"
-      ],
-      "statusLabels": [
-        "プロデューサー"
-      ]
-    },
-    {
       "id": "article-93531192",
       "title": "イコラブ「Venue101 紅白スペシャル」で「ラストノートしか知らない」披露（vois ヴォイス） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfTzhqNkFZTmpzN2Q4cTB3RzdpeXAzT0xubVVrSWdaYTRsWndQNGk2RElpQlhOV09qNWhVeDQ5eHFKT0NDaDNzZUZKaGxLVTNzUzRnaC1BNGQydl9sOTRlNzZLSjV6OHF0R1FRZUpoUjJ5LVNYOTROclNmcmpxbEE?oc=5",
@@ -2710,13 +3043,13 @@
       ]
     },
     {
-      "id": "article-1722809835",
-      "title": "おヨネが無音の中で歌い、それをSnow Man深澤辰哉とイコラブ野口衣織が見守る（コメントあり） - ナタリー",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2XzVwX1dHVXNYejRfRGl2VEFPQnN6bHZaQjFtNWZidnVCalNRZGZBZU5idnV2bFlwVDdLZ2xqczM3WDhXT3BSYVhvbFk?oc=5",
-      "summary": "おヨネが無音の中で歌い、それをSnow Man深澤辰哉とイコラブ野口衣織が見守る（コメントあり） ナタリー",
+      "id": "article-1098396138",
+      "title": "おヨネが無音の中で歌い、それをSnow Man深澤辰哉とイコラブ野口衣織が見守る（音楽ナタリー） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GbmNYd282OHM5WFlUOTdnQm03a3hxbGdqWm1sY1Faa1otMTg4TUdrVmFMUmx1RjZLOGlIUEJEX3p4czVUc1o4RUwzM2xXQXZNTHNPZnluR210TW9ENWRvYS16aWh2LTBEUy1weEE2RGhVRVVNLTlBQWpSNF9CVDQ?oc=5",
+      "summary": "おヨネが無音の中で歌い、それをSnow Man深澤辰哉とイコラブ野口衣織が見守る（音楽ナタリー） Yahoo!ニュース",
       "sourceId": "google-news-ikonoi",
       "sourceName": "Googleニュース: イコノイジョイ全体",
-      "publishedAt": "2026-12-12T12:37:00.000Z",
+      "publishedAt": "2026-12-12T12:38:10.000Z",
       "categories": [
         "equal-love"
       ],
@@ -2776,6 +3109,76 @@
       ],
       "statusLabels": [
         "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-1331077669",
+      "title": "PITARI★モナキエビダンがスゴ技挑戦イコラブ恋はじ完コピスノ深澤が大興奮 - WEBザテレビジョン",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNdkpsajNteVhaX2tIREZ0Z2I3Ym00QkdzWml3VW9NR3lpZGpYaUROd0t5M216OWJ5Nkl6OGFqQi1Pc2VQUFNnNTBQMEhnOW8?oc=5",
+      "summary": "PITARI★モナキエビダンがスゴ技挑戦イコラブ恋はじ完コピスノ深澤が大興奮 WEBザテレビジョン",
+      "sourceId": "google-news-ikonoi",
+      "sourceName": "Googleニュース: イコノイジョイ全体",
+      "publishedAt": "2026-12-12T07:02:37.000Z",
+      "categories": [
+        "equal-love",
+        "media"
+      ],
+      "categoryLabels": [
+        "=LOVE",
+        "テレビ・メディア"
+      ],
+      "people": [
+        "=LOVE"
+      ],
+      "personIds": [
+        "equal-love"
+      ],
+      "groupLabels": [
+        "=LOVE"
+      ],
+      "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-1791762337",
+      "title": "指原莉乃、人気ドーナツ屋シェフの“初心者でも作れる”パンレシピに感動⇒「神すぎる」「パン作る人には有料級」 - ハフポスト",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mRTk5Sm5ZMDBVUDNxMTljWFdraUlCbk5sNUlFZEd3N1BsY3NUM09lRGVBQTMtbW4tVkhNanVndUwxcmplTURDMWtWQmNFYmNqVjdpNi1oSGVISGt3XzdudXE0LU82bUotYnJvMDVmUVB1aGhwNUJ4SA?oc=5",
+      "summary": "指原莉乃、人気ドーナツ屋シェフの“初心者でも作れる”パンレシピに感動⇒「神すぎる」「パン作る人には有料級」 ハフポスト",
+      "sourceId": "google-news-sashihara",
+      "sourceName": "Googleニュース: 指原莉乃",
+      "publishedAt": "2026-12-12T07:00:44.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "sashihara-rino"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "people": [
+        "指原莉乃"
+      ],
+      "personIds": [
+        "sashihara-rino"
+      ],
+      "groupLabels": [
+        "プロデューサー",
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "memberNames": [
+        "指原莉乃"
+      ],
+      "statuses": [
+        "producer"
+      ],
+      "statusLabels": [
+        "プロデューサー"
       ]
     },
     {
@@ -2928,6 +3331,43 @@
       ]
     },
     {
+      "id": "article-1481451246",
+      "title": "新庄剛志、『クイズ＄ミリオネア』23年ぶり参戦 史上初の2度目の1000万円獲得へ 指原莉乃、いとうあさこ、中田敦彦も - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iNi1rNG1yX0lTYXdQeUlnVmdYMHB1RjdseVVrYXVwWFdIQS1uSjBLT1FtcGo0LWVoa2tfSVBoeW5rREV5WTlKV016dVJyNTRfVXd0X1NrdW56b2Jj?oc=5",
+      "summary": "新庄剛志、『クイズ＄ミリオネア』23年ぶり参戦 史上初の2度目の1000万円獲得へ 指原莉乃、いとうあさこ、中田敦彦も マイナビニュース",
+      "sourceId": "google-news-sashihara",
+      "sourceName": "Googleニュース: 指原莉乃",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "sashihara-rino"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "people": [
+        "指原莉乃"
+      ],
+      "personIds": [
+        "sashihara-rino"
+      ],
+      "groupLabels": [
+        "プロデューサー",
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "memberNames": [
+        "指原莉乃"
+      ],
+      "statuses": [
+        "producer"
+      ],
+      "statusLabels": [
+        "プロデューサー"
+      ]
+    },
+    {
       "id": "article-1903274345",
       "title": "新庄剛志が23年ぶり『クイズ＄ミリオネア』挑戦 前回は“鉛筆転がし”で1000万円獲得 指原莉乃、いとうあさこ、中田敦彦も参戦【コメントあり】（TV LIFE web） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaVUtVQU9JR1o3MGp0Mzl2NWNOWmdQY2MxRklOZXZoSTZZTHhUaS1UMU9zaEVtcEdlMjh5ZUxIWTBsWXBSMHZ5aS00YkpkeTBGZmx0WmIwWnljZFFEeWExRFBHLXgydWEtZUtmQ1ZnNXZnbVdWMzk1Nk5vVzFoazQ?oc=5",
@@ -2965,36 +3405,32 @@
       ]
     },
     {
-      "id": "article-1880108642",
-      "title": "江角怜音 ニアジョイ英会話組の現状を報告するシーン ≒JOY（ニアリーイコールジョイ・ニアジョイ ） - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nV0pZaTEyVnRTRUo4ZkJWOHppa25FcFRFMWlkTzVYQThudHU2RVNfV1VvR2xILVBtOVR0Z1JETVN0RkRNZEY5NzR3?oc=5",
-      "summary": "江角怜音 ニアジョイ英会話組の現状を報告するシーン ≒JOY（ニアリーイコールジョイ・ニアジョイ ） YouTube",
-      "sourceId": "google-news-nearly-equal-joy",
-      "sourceName": "Googleニュース: ≒JOY",
-      "publishedAt": "2026-12-11T08:45:36.000Z",
+      "id": "article-1343746969",
+      "title": "M!LKと＝LOVEが互いの曲でダンスコラボ！和気あいあいニコニコと踊る姿に「全員可愛すぎる」「推しと推しで神」「ビジュ良すぎ」と大反響（THE FIRST TIMES） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16NlZEQnp0Um9HVEh6VlVKY2JVTEl3azA0U013MkQ0b0xBb0lUQWI1TmtXRkZUVzdmRHB4SXhBUkdLYkZ0ajAwZVFjMjI2cG9sSUEwWnB0ZFc0TzdOYnZaZTEwMnBwRDlXd0xUTGVvc3RhUGpvU2hHLVNXUnN2ZzQ?oc=5",
+      "summary": "M!LKと＝LOVEが互いの曲でダンスコラボ！和気あいあいニコニコと踊る姿に「全員可愛すぎる」「推しと推しで神」「ビジュ良すぎ」と大反響（THE FIRST TIMES） Yahoo!ニュース",
+      "sourceId": "google-news-equal-love",
+      "sourceName": "Googleニュース: =LOVE",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "categories": [
         "ikonoi-joy",
-        "nearly-equal-joy"
+        "equal-love"
       ],
       "categoryLabels": [
         "イコノイジョイ全体",
-        "≒JOY"
+        "=LOVE"
       ],
       "people": [
-        "≒JOY",
-        "江角怜音"
+        "=LOVE"
       ],
       "personIds": [
-        "nearly-equal-joy",
-        "esumi-renon"
+        "equal-love"
       ],
       "groupLabels": [
-        "≒JOY",
+        "=LOVE",
         "イコノイジョイ全体"
       ],
-      "memberNames": [
-        "江角怜音"
-      ],
+      "memberNames": [],
       "statuses": [
         "active"
       ],
@@ -3032,6 +3468,52 @@
       ],
       "memberNames": [
         "蟹沢萌子"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
+      "id": "article-1268043165",
+      "title": "≠ME尾木波菜、鈴木瞳美、永田詩央里が語る「アイカツ！」「アイカツスターズ！」への熱い愛 新作映画でアフレコに挑戦 - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CUi1Tbk5hOHZpa0t4aTBUQllRQ1JKN215XzJiV0V5S2NIeDNKeEFxWEhONDRrb080WEFwM2ZCdl9MUzk5c0xObnotZEM?oc=5",
+      "summary": "≠ME尾木波菜、鈴木瞳美、永田詩央里が語る「アイカツ！」「アイカツスターズ！」への熱い愛 新作映画でアフレコに挑戦 ナタリー",
+      "sourceId": "google-news-not-equal-me",
+      "sourceName": "Googleニュース: ≠ME",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "not-equal-me",
+        "media"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "≠ME",
+        "テレビ・メディア"
+      ],
+      "people": [
+        "≠ME",
+        "尾木波菜",
+        "鈴木瞳美",
+        "永田詩央里"
+      ],
+      "personIds": [
+        "not-equal-me",
+        "ogi-hana",
+        "suzuki-hitomi",
+        "nagata-shiori"
+      ],
+      "groupLabels": [
+        "≠ME",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [
+        "尾木波菜",
+        "鈴木瞳美",
+        "永田詩央里"
       ],
       "statuses": [
         "active"
@@ -3112,40 +3594,6 @@
       ]
     },
     {
-      "id": "article-976241385",
-      "title": "M!LKと＝LOVEが互いの曲でダンスコラボ！和気あいあいニコニコと踊る姿に「全員可愛すぎる」「推しと推しで神」「ビジュ良すぎ」と大反響（THE FIRST TIMES） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16NlZEQnp0Um9HVEh6VlVKY2JVTEl3azA0U013MkQ0b0xBb0lUQWI1TmtXRkZUVzdmRHB4SXhBUkdLYkZ0ajAwZVFjMjI2cG9sSUEwWnB0ZFc0TzdOYnZaZTEwMnBwRDlXd0xUTGVvc3RhUGpvU2hHLVNXUnN2ZzQ?oc=5",
-      "summary": "M!LKと＝LOVEが互いの曲でダンスコラボ！和気あいあいニコニコと踊る姿に「全員可愛すぎる」「推しと推しで神」「ビジュ良すぎ」と大反響（THE FIRST TIMES） Yahoo!ニュース",
-      "sourceId": "google-news-ikonoi",
-      "sourceName": "Googleニュース: イコノイジョイ全体",
-      "publishedAt": "2026-12-11T07:12:02.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "equal-love"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "=LOVE"
-      ],
-      "people": [
-        "=LOVE"
-      ],
-      "personIds": [
-        "equal-love"
-      ],
-      "groupLabels": [
-        "=LOVE",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
       "id": "article-124460780",
       "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京公演 配信チケット発売のお知らせ | スマートニュース - SmartNews",
       "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPUm5uNTdQOWNKMFBWN0V3eF8yUS0wOHpvUzNYZGx4Uzk1cVZ3VHdXdk5la2IzNmRFaXN2djdfSlRQdklLM240VEtUaEstbkxRU0FNODFYQUlGR0lYRE9xWGEtWUpXS1hfUmtQak9YU2FPaWV0ZktyYmR1cjdCZ25qckZadFZNNlQwSzVOSXc0RUpFb2swY2NrNlJXcmZiMG1UVnZMY2RsbGEtcjBRQlo4QjJyLXpNcmNLNU5RRlluSVliN19BamNwN0xTejAzcV9BQjUybnFpQkFKSFMxTWYtR1NWQkNqQVR4U3FhNU9sRXQxRk52dWNfUzhMSllEY3dFSmdiZDZnQUFiY2JFMklhbmJnZnJibFVvZlpVZVlxSFBpVXptc2VfRWlXTjhJX3hLTmQtSXEtUWRVdE03bkJhckhsMzlWSlhYbmZxbWpfa25hSV9yU3Rscm11dkhnQ3BMaW9jQTBKdWttYVFMcWlRNWRFTnRFMnhiUzFnTTZxbGJIbE80bjcyR2NUTTJwcjlMU2lmZXFtZnY5TWRhb29WTUo4dkJOam1NTTl6bU5zVW45b0RZcWt1Q3ctR2NYR2x3VUYtV2lqcnlXVnJvcEhXZDhXdWlSYVlFOFhBRXNSRmo2QW9oby1yZ1Q4ZVFFRUt4cGMzYXFSZHZ1aUdJRTRqYW5nRmNLRFRIY3hyaVprOG5xb0stYklrMVhlZEE0NjFOdm04bUE3UlRQUnBvMVQwMGZ1eE5MckNKbHFmX2tkWm9uUjhXVHN2bV9saC1nS2pk?oc=5",
@@ -3218,52 +3666,6 @@
       ],
       "statusLabels": [
         "プロデューサー"
-      ]
-    },
-    {
-      "id": "article-1268043165",
-      "title": "≠ME尾木波菜、鈴木瞳美、永田詩央里が語る「アイカツ！」「アイカツスターズ！」への熱い愛 新作映画でアフレコに挑戦 - ナタリー",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CUi1Tbk5hOHZpa0t4aTBUQllRQ1JKN215XzJiV0V5S2NIeDNKeEFxWEhONDRrb080WEFwM2ZCdl9MUzk5c0xObnotZEM?oc=5",
-      "summary": "≠ME尾木波菜、鈴木瞳美、永田詩央里が語る「アイカツ！」「アイカツスターズ！」への熱い愛 新作映画でアフレコに挑戦 ナタリー",
-      "sourceId": "google-news-not-equal-me",
-      "sourceName": "Googleニュース: ≠ME",
-      "publishedAt": "2026-12-10T22:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me",
-        "media"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME",
-        "テレビ・メディア"
-      ],
-      "people": [
-        "≠ME",
-        "尾木波菜",
-        "鈴木瞳美",
-        "永田詩央里"
-      ],
-      "personIds": [
-        "not-equal-me",
-        "ogi-hana",
-        "suzuki-hitomi",
-        "nagata-shiori"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [
-        "尾木波菜",
-        "鈴木瞳美",
-        "永田詩央里"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
       ]
     },
     {
@@ -3557,50 +3959,6 @@
       ]
     },
     {
-      "id": "article-924549463",
-      "title": "指原莉乃プロデュース ≠ME（ノットイコールミー） 新メンバー3名が加入した新体制をお披露目 - USENの音楽情報サイト",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xQVJ3NGp5bTBWdFN4N2tPUjFybEVZdk5hX0Z1V2kxbUZYWFNEd1JydzNISzhhTEU2NzFraUVtc2dQTlFSLUtDVkdxdlFPeUx1UTFBY21ubw?oc=5",
-      "summary": "指原莉乃プロデュース ≠ME（ノットイコールミー） 新メンバー3名が加入した新体制をお披露目 USENの音楽情報サイト",
-      "sourceId": "google-news-sashihara",
-      "sourceName": "Googleニュース: 指原莉乃",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me",
-        "sashihara-rino"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME",
-        "指原莉乃"
-      ],
-      "people": [
-        "≠ME",
-        "指原莉乃"
-      ],
-      "personIds": [
-        "not-equal-me",
-        "sashihara-rino"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "プロデューサー",
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "memberNames": [
-        "指原莉乃"
-      ],
-      "statuses": [
-        "active",
-        "producer"
-      ],
-      "statusLabels": [
-        "所属アイドル",
-        "プロデューサー"
-      ]
-    },
-    {
       "id": "article-948225296",
       "title": "2027年2月3日（水）発売 ≠ME 13thシングル「君の青に成る」ノイミー盤発売記念イベント開催決定！ | スマートニュース - SmartNews",
       "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPQzRET2JmZ0w4dnYteko5RkZxS1U1Zk5wdTRfQjM5bHQtWG1YcnR5ZXMzaHB2SUl1MGJDZXpSbEpwU0dEencxOHFsenM3azZrczVvNDBxSDhpb3VhUk9wOVRQcWMxaEw1VExpV1I5WkdraHhNeUE1Qzh0aVM2N2c1aVh5dml3M2FvVF9aTHRhaU1yalBzcG9HVmlGT1RNX0ppUk15a0NDdnpIeENrNDhLcVZwcTFkalpMZWZZdlUtUHA1Tk9SUFdYbkduN1JEYXNMMEg4a1B0ZXNRM0k3M0pESW1Dc1RjSG9kNUlFQ3dqVHN0ZHBDM2kxWXdsaVg4Y3R3U1gxM3o1aVdwbWxlRU5lQjgxY1BkTlNoT1lRZzQ3YjdXVzhfRFBoM2dTUWRCUTRrVmhSS0R2X1FfYm1lSG5xeG1PWU5MZFd5eWtpM2c0Yi1Sa1pvNjc0cFM0UDY2TUlONUJxZ1NCRDdYNWFBU2xoWTJuMlR5alg5OFppOXR0NWl4dFhaQkZIWmdvbUJqU1BYcFZiT01MNjlzYURwdGJ6VXZiSXVtaTRvcUdzalZ2eXhJV3F2Y2lYaEo5c1luY0xIQUM3TlkxUlA4TWtnNDg5OFR5UW5YWG9ia3dPeVNWUkVwZEFWaHRhZnktOW5kaHBLQVJuSmlfem5mWjJSR1lMeUF6WVNSMzBONDBDWmlDZXRYX2JkV3BHVjdMSGViZHgwUE80VEpHRVJMdldLQkZyUl9VRWNQbGxablpQdTB6VzdRMGF1b1R5U2JQSlN3d3BGVHZvb1RoUQ?oc=5",
@@ -3639,9 +3997,9 @@
       ]
     },
     {
-      "id": "article-841230000",
+      "id": "article-2136999391",
       "title": "イコラブ・音嶋莉沙、ツインテール×全身白コーデに絶賛の声「か、かわいい〜！！」「人生豊かにしてくれてありがとう」 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVdNNXRDamJKcXZvRVRpdlpLTUp0Y1c5SzRuZ0YzYUdJdmQxN3E2RFNlSm1kTjJfaFJNci1NRnNMZjUtVHIybVoyTGZGdjZlbGtHV2hMWDZ6TDktMVVwM1VtbDdEeWk4WWpZZzF5dEl4YWpoNUlkNjJpeGNfSVpVTC14bGtPd3piR2pSUnZn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzeWxLRDJPWjlrU3ZhcGxWYWpuQWRtNHRjQUM4M3BYQVQ0QjBkQ1lucjktUk15Y1NmYVhWMGVTQ3FxMzhxcGpDY3ZBY2JtZW9NYUZyS2ZXUFJRNVY0cnRNTHNzNEhyU0EtR0poS1g4cVRCVldRYl9iaWZjemJ5SlE?oc=5",
       "summary": "イコラブ・音嶋莉沙、ツインテール×全身白コーデに絶賛の声「か、かわいい〜！！」「人生豊かにしてくれてありがとう」 Yahoo!ニュース",
       "sourceId": "google-news-ikonoi",
       "sourceName": "Googleニュース: イコノイジョイ全体",
@@ -3666,78 +4024,6 @@
       "memberNames": [
         "音嶋莉沙"
       ],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-414732934",
-      "title": "『＝LOVE』大谷映美里、大阪・御堂筋イルミ前でのメンバー4ショット公開！黒コーデの”美の共演”にファン歓喜「美女が大量発生」「イルミよりも4人が輝いてる」（中日スポーツ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcXlZSGRqaHgzTloteHZlWkIzX1pVWnE4S1YxTjFGbUpkbTJPLVJzYUtNVkdGalkzNTVvX05TeHNSYXROT2l2RF9RMGNDRDZTUm53MVYtVFpKbERtTmNlV0JlcTlJeS1BOHdnTi1FM1EzX2FiMDVZV2E1eXRSUWc?oc=5",
-      "summary": "『＝LOVE』大谷映美里、大阪・御堂筋イルミ前でのメンバー4ショット公開！黒コーデの”美の共演”にファン歓喜「美女が大量発生」「イルミよりも4人が輝いてる」（中日スポーツ） Yahoo!ニュース",
-      "sourceId": "google-news-ikonoi",
-      "sourceName": "Googleニュース: イコノイジョイ全体",
-      "publishedAt": "2026-12-09T21:15:53.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "equal-love"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "=LOVE"
-      ],
-      "people": [
-        "=LOVE",
-        "大谷映美里"
-      ],
-      "personIds": [
-        "equal-love",
-        "otani-emiri"
-      ],
-      "groupLabels": [
-        "=LOVE",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [
-        "大谷映美里"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-265638429",
-      "title": "≠ME、新メンバー3人が長所をアピール まさかの回答に指原Pもツッコミ「それでは選んでない（笑）」 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95T2lPdWxmV19odUg4MWNzblZ1SG5xMVBDdnh0SDNSc2FVZVFMcGxQajJOb3VoVGktLWo2N19meFBYTlY1RHVyZGhVUXlBTGpEdDRnRW1wa1J3OV80WGlhQVNLSTBOQWw2aG1WRzkyQQ?oc=5",
-      "summary": "≠ME、新メンバー3人が長所をアピール まさかの回答に指原Pもツッコミ「それでは選んでない（笑）」 山陽新聞",
-      "sourceId": "google-news-not-equal-me",
-      "sourceName": "Googleニュース: ≠ME",
-      "publishedAt": "2026-12-09T15:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME"
-      ],
-      "people": [
-        "≠ME"
-      ],
-      "personIds": [
-        "not-equal-me"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
       "statuses": [
         "active"
       ],
@@ -4333,6 +4619,44 @@
       ]
     },
     {
+      "id": "article-1514448330",
+      "title": "≠ME櫻井もも、新メンバーオーディションで見せた“怖い顔”に言及「ちょっと話題になっちゃって…てへ！」【新体制 記者発表会】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xZTVDcl9uTHJwWjVkN1pJRVppVDhhYUpjUW5XRVFvZDNQR2c4blFqSFBPRHg0M2hhbTJTd2tLV04tU3JaVE9kZGZtY2pNbTBKa0lZUjh2NEZaMGdGWW5TdVlKbzBJcjRiejQ2dTRLVFNuVDJUanpJbVdYOWo5REk?oc=5",
+      "summary": "≠ME櫻井もも、新メンバーオーディションで見せた“怖い顔”に言及「ちょっと話題になっちゃって…てへ！」【新体制 記者発表会】 Yahoo!ニュース",
+      "sourceId": "google-news-not-equal-me",
+      "sourceName": "Googleニュース: ≠ME",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "not-equal-me"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "≠ME"
+      ],
+      "people": [
+        "≠ME",
+        "櫻井もも"
+      ],
+      "personIds": [
+        "not-equal-me",
+        "sakurai-momo"
+      ],
+      "groupLabels": [
+        "≠ME",
+        "イコノイジョイ全体"
+      ],
+      "memberNames": [
+        "櫻井もも"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
       "id": "article-873305033",
       "title": "≠ME先輩メンバーが語る新メンバーの魅力「お家ではヒーローごっこをよくする」「リアクションが100面相」意外な素顔発覚【新体制 記者発表会】 - モデルプレス",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyeEhRRE5KTGVZWE5CLXljcDB6TWY1REdndHZzT0NhM2JRSGt2T2JjdDhhMVlIcUpqQ3FCWVpJcGdUMi1sNmVJby1iNNIBR0FVX3lxTE9DX2MzTnUzRzd2ZlN1aFU0el92cFI4VUc2eUN4V3lUOVptVU1iMTJOQjloOUZySG5DQ1BFSmNJUkUzMWo1aGFF?oc=5",
@@ -4429,44 +4753,6 @@
         "イコノイジョイ全体"
       ],
       "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-1252910405",
-      "title": "≠ME櫻井もも、新メンバーオーディションで見せた“怖い顔”に言及「ちょっと話題になっちゃって…てへ！」【新体制 記者発表会】 - モデルプレス",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pMEJaUzlnZkNmVVljbmliUkd2em1Mek9xYVYwbW1PZDk1eUpYcEl3SGZ2V2Z5VS1mXzhnM0sxT0Zqa0c3bWFQS1VUc9IBR0FVX3lxTFBHWlllbFAwSTFycEY3TTJycVA3ZjJRVGVuRWtxYVhiSjROWGo3bjFDSmpSOE9VLUtsU1QxWkFvTXVqNi1rN1hN?oc=5",
-      "summary": "≠ME櫻井もも、新メンバーオーディションで見せた“怖い顔”に言及「ちょっと話題になっちゃって…てへ！」【新体制 記者発表会】 モデルプレス",
-      "sourceId": "google-news-not-equal-me",
-      "sourceName": "Googleニュース: ≠ME",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME"
-      ],
-      "people": [
-        "≠ME",
-        "櫻井もも"
-      ],
-      "personIds": [
-        "not-equal-me",
-        "sakurai-momo"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [
-        "櫻井もも"
-      ],
       "statuses": [
         "active"
       ],
@@ -4975,76 +5261,6 @@
       ],
       "statusLabels": [
         "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-526225920",
-      "title": "≠MEに新メンバー3名が加入、グループは14人体制へ 明日「FNS歌謡祭」で初パフォーマンス - ナタリー",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GSnY1UzR6VjgwbmJGZ0p1NzF4WHdlZXlfX3V0SDF1VGU1d21Da1J5WWkwdmpTVm1vcFBhM2wyU0xiQjV2bnZDdVBlZGk?oc=5",
-      "summary": "≠MEに新メンバー3名が加入、グループは14人体制へ 明日「FNS歌謡祭」で初パフォーマンス ナタリー",
-      "sourceId": "google-news-not-equal-me",
-      "sourceName": "Googleニュース: ≠ME",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME"
-      ],
-      "people": [
-        "≠ME"
-      ],
-      "personIds": [
-        "not-equal-me"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-1930051680",
-      "title": "≠ME、新メンバー3人発表 指原プロデューサー「私も『輝き』を見つけられた感覚はありました」【本人コメント＆指原総評】 - 佐賀新聞",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80MFlKS29rblo1RkdTQ0RwcnVubVZYOVhidWpSLThmVnE4TGNVS3MwYXA3UHJmMEtVVjAzUHZndjBud19kRzVwU3VQdzItcjZ3X3E1NF93?oc=5",
-      "summary": "≠ME、新メンバー3人発表 指原プロデューサー「私も『輝き』を見つけられた感覚はありました」【本人コメント＆指原総評】 佐賀新聞",
-      "sourceId": "google-news-not-equal-me",
-      "sourceName": "Googleニュース: ≠ME",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME"
-      ],
-      "people": [
-        "≠ME"
-      ],
-      "personIds": [
-        "not-equal-me"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active",
-        "producer"
-      ],
-      "statusLabels": [
-        "所属アイドル",
-        "プロデューサー"
       ]
     },
     {
@@ -6076,86 +6292,6 @@
       ]
     },
     {
-      "id": "article-385676901",
-      "title": "【レコ大】指原莉乃プロデュース≠ME、編曲賞の一報に「輪になって泣いて喜びました」 - 日刊スポーツ",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PNEZhUWppU2Y5U25NS1VtcF9kSm5jdnB2TmNuYnpieVo4Vk9ZNmJKQUFJaUZUMVdMZk1JNlBGOUlTVTEwaDBmVDlvaTNxeDVyX2tmZDVCRVlrSXU0Y0ZFcXB6YnBYSFk4bl9MY19OMWo5bWJEaUl30gF_QVVfeXFMUG9pTjJOTXFCNUJOVVRZVkJRYTA1V2JWQVdSdjNzUXN2VXZtbXUxenN6V1RRUDljM3VsbXhyT21DbVVhU0dMOGdZX2F1ZFcySnp0b2tzU3k3TGI1TUVLY2NieEJqeVgwM2k5SVdQVzJfdzdBclVaTU5TV1g1UVJHWQ?oc=5",
-      "summary": "【レコ大】指原莉乃プロデュース≠ME、編曲賞の一報に「輪になって泣いて喜びました」 日刊スポーツ",
-      "sourceId": "google-news-sashihara",
-      "sourceName": "Googleニュース: 指原莉乃",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me",
-        "sashihara-rino"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME",
-        "指原莉乃"
-      ],
-      "people": [
-        "≠ME",
-        "指原莉乃"
-      ],
-      "personIds": [
-        "not-equal-me",
-        "sashihara-rino"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "プロデューサー",
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "memberNames": [
-        "指原莉乃"
-      ],
-      "statuses": [
-        "active",
-        "producer"
-      ],
-      "statusLabels": [
-        "所属アイドル",
-        "プロデューサー"
-      ]
-    },
-    {
-      "id": "article-725403658",
-      "title": "≒JOY、自己最高PTで「合算シングル」1位 週間音楽で2冠【オリコンランキング】｜ORICON NEWS｜Web東奥 - 東奥日報社",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fdWdnWUhGMDdic0RmN0FSWURsdTRrS1RtczVmSi1XWDBDa0NYR3J3Vld4Wmo3RXhyOGpUSzVuRjNwZjJFdXBkel9zZFpBaGpIUVU2NUxmSEs?oc=5",
-      "summary": "≒JOY、自己最高PTで「合算シングル」1位 週間音楽で2冠【オリコンランキング】｜ORICON NEWS｜Web東奥 東奥日報社",
-      "sourceId": "google-news-nearly-equal-joy",
-      "sourceName": "Googleニュース: ≒JOY",
-      "publishedAt": "2026-12-02T03:31:15.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "nearly-equal-joy",
-        "release"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≒JOY",
-        "新曲・リリース"
-      ],
-      "people": [
-        "≒JOY"
-      ],
-      "personIds": [
-        "nearly-equal-joy"
-      ],
-      "groupLabels": [
-        "≒JOY",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
       "id": "article-1122754594",
       "title": "【12/1 後半】紅白出場イコラブ樹愛羅歌唱 - TVer",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HZUhSOGpkOUJXRk4zZ1dvZTJSa3IxU2Q5TTU0Mzc2R0FmS01MV0QtcDBJQ0JaQWkwczZHOVFhaUJCLXJySjkzMnBzRQ?oc=5",
@@ -6556,42 +6692,6 @@
       ],
       "groupLabels": [
         "≒JOY",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-13023847",
-      "title": "＝LOVE「ベストアーティスト2026」直前インタビュー 『恋、はじめました。』を披露 デビュー10年目の思いを語る - 日本テレビ",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iMXRlQUlJc3FKN2NYVUpmUVNLUUQycXVObXZ0b0ZsYTVQMU9IaWJPdXJGMWc0eDJadGZtZXhCQmF2OWpGWWtWdGRpOXlmcDNoVHBJU3lyMDRsS0dJRUJaY3BuS3BUVWEwcS1aWkEzdWdldlVoMEE?oc=5",
-      "summary": "＝LOVE「ベストアーティスト2026」直前インタビュー 『恋、はじめました。』を披露 デビュー10年目の思いを語る 日本テレビ",
-      "sourceId": "google-news-equal-love",
-      "sourceName": "Googleニュース: =LOVE",
-      "publishedAt": "2026-11-28T11:05:35.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "equal-love",
-        "media"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "=LOVE",
-        "テレビ・メディア"
-      ],
-      "people": [
-        "=LOVE"
-      ],
-      "personIds": [
-        "equal-love"
-      ],
-      "groupLabels": [
-        "=LOVE",
         "イコノイジョイ全体"
       ],
       "memberNames": [],
@@ -7027,40 +7127,6 @@
       ],
       "groupLabels": [
         "≒JOY",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-10390596",
-      "title": "【＝LOVE Official Fan Club】 9周年記念「＝LOVE オリジナルラバーコードクリップ」プレゼント決定！ - ＝LOVE Official Fan Club",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jNHpjSkZRdWJKenhGVHVrTktzamktX3l1eUJWQUVwU0Q1VFlyZ3cwaXhHSTNwcVBIZWFTaW9LVjVrZ0w0bllvR0J5TDc3Wlho?oc=5",
-      "summary": "【＝LOVE Official Fan Club】 9周年記念「＝LOVE オリジナルラバーコードクリップ」プレゼント決定！ ＝LOVE Official Fan Club",
-      "sourceId": "google-news-equal-love",
-      "sourceName": "Googleニュース: =LOVE",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "equal-love"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "=LOVE"
-      ],
-      "people": [
-        "=LOVE"
-      ],
-      "personIds": [
-        "equal-love"
-      ],
-      "groupLabels": [
-        "=LOVE",
         "イコノイジョイ全体"
       ],
       "memberNames": [],
@@ -8170,6 +8236,43 @@
       ]
     },
     {
+      "id": "article-1184368752",
+      "title": "指原莉乃、結婚願望に揺れる本音 「赤ワイン飲みすぎて…」「自分の家なのに『ごめ～ん』とか…」一人がいい瞬間も - オリコンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQd0hLR3FoWE82RVpNbGFUb3hURDdvb0ZaLTVEQjI2RUFsQkJSQVZHZk1BNy04NmRfUlNlNFVfeUhjWHNlWFl3Q3VVc3lBcTNjeHN4VWln?oc=5",
+      "summary": "指原莉乃、結婚願望に揺れる本音 「赤ワイン飲みすぎて…」「自分の家なのに『ごめ～ん』とか…」一人がいい瞬間も オリコンニュース",
+      "sourceId": "google-news-sashihara",
+      "sourceName": "Googleニュース: 指原莉乃",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "categories": [
+        "ikonoi-joy",
+        "sashihara-rino"
+      ],
+      "categoryLabels": [
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "people": [
+        "指原莉乃"
+      ],
+      "personIds": [
+        "sashihara-rino"
+      ],
+      "groupLabels": [
+        "プロデューサー",
+        "イコノイジョイ全体",
+        "指原莉乃"
+      ],
+      "memberNames": [
+        "指原莉乃"
+      ],
+      "statuses": [
+        "producer"
+      ],
+      "statusLabels": [
+        "プロデューサー"
+      ]
+    },
+    {
       "id": "article-2073574123",
       "title": "乃木坂46、イコラブらが名曲を熱唱 なぜ松浦亜弥は今も「別格のアイドル」として語り継がれるのか（エンタメNEXT） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81Wll2RU4yZkFqdmp5c0JNcm5JVkdOcXp2WjdFMG9YVnZldDQ3WFBxc3hIemRrYUJBWlA4Y3FDUzFYRVdJaU90M21HOFNJdkx4LVExMjAyblU0MDJ6NnFsclNCQ19zSWVqMC1wVU03Qkh2YlZDQlFURnVIc1ZWY3M?oc=5",
@@ -8496,6 +8599,37 @@
       ]
     },
     {
+      "id": "article-1767987637",
+      "title": "モナキ、イコラブ初出場 紅白歌合戦 ラルクは久々｜四国新聞WEB朝刊 - 四国新聞",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3TFZ0YVNvQVlQbDU1RGQ2Vm5EaWxqYlZCN3ZQT1p6YzBMdlRVY3YzOVo4SW9uSkdpVHVqNUVLMVZnZ3lfNktDRFIyakZrOEpMZnlYdHd2SFdNajZLQ1pDbTJGM0lMWktpWE00c01tdmZ2WDVsZTIw0gF8QVVfeXFMTUV1MkRiZk9vOXIwZDJYTmEtUWM1czVNSUNDcmJIT1p6U1ZJYkZPQjVsdWc3M3g4ejJVdkdhUUhCTzV6LWY0dm9aMDJjX3ZUUnFLUFJDeWFQVDVFdjh5U1BBdDMtbTJEdzBkVkxWZzBCWGFCaXYwUnBkTnhXcQ?oc=5",
+      "summary": "モナキ、イコラブ初出場 紅白歌合戦 ラルクは久々｜四国新聞WEB朝刊 四国新聞",
+      "sourceId": "google-news-ikonoi",
+      "sourceName": "Googleニュース: イコノイジョイ全体",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "categories": [
+        "equal-love"
+      ],
+      "categoryLabels": [
+        "=LOVE"
+      ],
+      "people": [
+        "=LOVE"
+      ],
+      "personIds": [
+        "equal-love"
+      ],
+      "groupLabels": [
+        "=LOVE"
+      ],
+      "memberNames": [],
+      "statuses": [
+        "active"
+      ],
+      "statusLabels": [
+        "所属アイドル"
+      ]
+    },
+    {
       "id": "article-1822972398",
       "title": "「NHK紅白歌合戦」イコラブ、きゅーすと、Ayumu Imazu、Aぇ! group、EBiDAN、マカえん、モナキが初出場 - ナタリー",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51N3JianZQSzdMTzFHb1prcjFRcklSTkwtTjZiWXBvTF9oN3lLMmtCdUlqSExJaFNOcG1HMlJsS1BzM3NpYVl1Y25OZzE?oc=5",
@@ -8524,48 +8658,6 @@
       ],
       "statusLabels": [
         "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-1005200137",
-      "title": "ベストプロデューサー賞受賞の指原莉乃、喜びショット投稿…イコノイジョイへのコメントに「ついていきます」の声 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LYURQbkZ5RWlwTlRKcHZjU1ByV0MyUkl1Rm1qMHNweGxvcDVOYmVvUERaem5Ebkp1SGZFVUJZTmZtQTEwQzNCWDhwZU0zODhOTkNlLUFselZzVExMMGxmVmNZQl91UzFvLWJPT0x1MUJWVU41YjAwLWtuSl9QMkk?oc=5",
-      "summary": "ベストプロデューサー賞受賞の指原莉乃、喜びショット投稿…イコノイジョイへのコメントに「ついていきます」の声 Yahoo!ニュース",
-      "sourceId": "google-news-ikonoi",
-      "sourceName": "Googleニュース: イコノイジョイ全体",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "sashihara-rino"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "people": [
-        "イコノイジョイ",
-        "指原莉乃"
-      ],
-      "personIds": [
-        "ikonoi-joy",
-        "sashihara-rino"
-      ],
-      "groupLabels": [
-        "イコノイジョイ",
-        "プロデューサー",
-        "イコノイジョイ全体",
-        "指原莉乃"
-      ],
-      "memberNames": [
-        "指原莉乃"
-      ],
-      "statuses": [
-        "active",
-        "producer"
-      ],
-      "statusLabels": [
-        "所属アイドル",
-        "プロデューサー"
       ]
     },
     {
@@ -8798,108 +8890,31 @@
       ]
     },
     {
-      "id": "article-434651295",
-      "title": "イコラブに国税庁が感謝状、e-tax広報活動貢献で 山本杏奈「若い世代にも身近に感じてもらえたらうれしい」 - サンスポ",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZ2ZYS2cwNFUta042ZHo0S1BfUmsxZXZ6cHdyRnM5bXh4bG1aQ2VhVkRPdkMxR0hTNTcyY1JiVXZ3QnNOTkNUUVJhSnhCSGt6cXZTZkJWNGsxcU9xZTd3TnZKTXNzX29VRHFXZ3Q2MlBGR0VnVVE?oc=5",
-      "summary": "イコラブに国税庁が感謝状、e-tax広報活動貢献で 山本杏奈「若い世代にも身近に感じてもらえたらうれしい」 サンスポ",
-      "sourceId": "google-news-ikonoi",
-      "sourceName": "Googleニュース: イコノイジョイ全体",
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "categories": [
-        "equal-love"
-      ],
-      "categoryLabels": [
-        "=LOVE"
-      ],
-      "people": [
-        "=LOVE",
-        "山本杏奈"
-      ],
-      "personIds": [
-        "equal-love",
-        "yamamoto-anna"
-      ],
-      "groupLabels": [
-        "=LOVE"
-      ],
-      "memberNames": [
-        "山本杏奈"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-2052135533",
-      "title": "≒JOY 6thシングル表題曲『ロックスター様』MV公開！！江角怜音がセンターを務める、憧れの終わりを歌う、ダークなロックアンセム！ - ガルポ！",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jam13SGtBbGhGNUkzbmYzXzAwWmhVaXVBMVZ0c3IwMGc4ZV9qZlhlWHZONWk0dFljcTJXc3VsdjgxQ1JHQVlRMQ?oc=5",
-      "summary": "≒JOY 6thシングル表題曲『ロックスター様』MV公開！！江角怜音がセンターを務める、憧れの終わりを歌う、ダークなロックアンセム！ ガルポ！",
-      "sourceId": "google-news-nearly-equal-joy",
-      "sourceName": "Googleニュース: ≒JOY",
-      "publishedAt": "2026-11-12T00:03:42.000Z",
+      "id": "article-767442786",
+      "title": "ベストプロデューサー賞受賞の指原莉乃、喜びショット投稿…イコノイジョイへのコメントに「ついていきます」の声 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LYURQbkZ5RWlwTlRKcHZjU1ByV0MyUkl1Rm1qMHNweGxvcDVOYmVvUERaem5Ebkp1SGZFVUJZTmZtQTEwQzNCWDhwZU0zODhOTkNlLUFselZzVExMMGxmVmNZQl91UzFvLWJPT0x1MUJWVU41YjAwLWtuSl9QMkk?oc=5",
+      "summary": "ベストプロデューサー賞受賞の指原莉乃、喜びショット投稿…イコノイジョイへのコメントに「ついていきます」の声 Yahoo!ニュース",
+      "sourceId": "google-news-sashihara",
+      "sourceName": "Googleニュース: 指原莉乃",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
       "categories": [
         "ikonoi-joy",
-        "nearly-equal-joy",
-        "release"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≒JOY",
-        "新曲・リリース"
-      ],
-      "people": [
-        "≒JOY",
-        "江角怜音"
-      ],
-      "personIds": [
-        "nearly-equal-joy",
-        "esumi-renon"
-      ],
-      "groupLabels": [
-        "≒JOY",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [
-        "江角怜音"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
-      ]
-    },
-    {
-      "id": "article-2009324888",
-      "title": "「これがアイドル」指原莉乃が「ノイミー」候補生を絶賛！“最終候補”１０名発表にネット話題「残ったのは歌唱力のある子」 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHJCUzZjZm1xdC1zTzJGSW5CYlk4VDUyTWVRZ01iVU1pUnhUQl9rRDgxdEdOMmR6VnprQVozOWcwaGM3bFdNcl93ZWh0RmlENU9ybW9FMnVYbGpERkhYU01NbnJpbVF4ZnVNVTU0aGYyWnQ0YjBJaXRSZlNDUE9ObEoxVzVTaE13M1E1dkpn?oc=5",
-      "summary": "「これがアイドル」指原莉乃が「ノイミー」候補生を絶賛！“最終候補”１０名発表にネット話題「残ったのは歌唱力のある子」 Yahoo!ニュース",
-      "sourceId": "google-news-ikonoi",
-      "sourceName": "Googleニュース: イコノイジョイ全体",
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me",
         "sashihara-rino"
       ],
       "categoryLabels": [
         "イコノイジョイ全体",
-        "≠ME",
         "指原莉乃"
       ],
       "people": [
-        "≠ME",
+        "イコノイジョイ",
         "指原莉乃"
       ],
       "personIds": [
-        "not-equal-me",
+        "ikonoi-joy",
         "sashihara-rino"
       ],
       "groupLabels": [
-        "≠ME",
+        "イコノイジョイ",
         "プロデューサー",
         "イコノイジョイ全体",
         "指原莉乃"
@@ -8914,42 +8929,6 @@
       "statusLabels": [
         "所属アイドル",
         "プロデューサー"
-      ]
-    },
-    {
-      "id": "article-252905416",
-      "title": "≠ME『≠ME 特別公演 2026』開催、新メンバーオーディション主題歌「名無しのシンデレラ」初披露 - KING RECORDS TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WQkNEZ0VGTGIwbUFGeEU4TXUzQjNmQlM5QkJEX2tNVDgyTG1sQzBUQlo4RXU3UTlack5JM2tLaTloWmtTTFNTMm1sVHRrSEJHMTFDb3lHVFM?oc=5",
-      "summary": "≠ME『≠ME 特別公演 2026』開催、新メンバーオーディション主題歌「名無しのシンデレラ」初披露 KING RECORDS TODAY",
-      "sourceId": "google-news-not-equal-me",
-      "sourceName": "Googleニュース: ≠ME",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "categories": [
-        "ikonoi-joy",
-        "not-equal-me",
-        "live-event"
-      ],
-      "categoryLabels": [
-        "イコノイジョイ全体",
-        "≠ME",
-        "ライブ・イベント"
-      ],
-      "people": [
-        "≠ME"
-      ],
-      "personIds": [
-        "not-equal-me"
-      ],
-      "groupLabels": [
-        "≠ME",
-        "イコノイジョイ全体"
-      ],
-      "memberNames": [],
-      "statuses": [
-        "active"
-      ],
-      "statusLabels": [
-        "所属アイドル"
       ]
     }
   ]
