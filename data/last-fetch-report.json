@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T05:37:46.325Z",
+  "updatedAt": "2026-12-21T15:16:18.589Z",
   "summary": {
     "sourcesTotal": 13,
     "sourcesEnabled": 9,
-    "articlesSaved": 240,
-    "duplicatesSkipped": 99
+    "articlesSaved": 224,
+    "duplicatesSkipped": 68
   },
   "sources": [
     {
@@ -53,8 +53,8 @@
       "url": "https://news.google.com/rss/search?q=%22%E3%82%A4%E3%82%B3%E3%83%8E%E3%82%A4%E3%82%B8%E3%83%A7%E3%82%A4%22%20OR%20%22%E3%82%A4%E3%82%B3%E3%83%A9%E3%83%96%22%20OR%20%22%E3%83%8E%E3%82%A4%E3%83%9F%E3%83%BC%22%20OR%20%22%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A4%22&hl=ja&gl=JP&ceid=JP:ja",
       "ok": true,
       "fetched": 100,
-      "matched": 80,
-      "skipped": 20,
+      "matched": 78,
+      "skipped": 22,
       "error": ""
     },
     {
@@ -63,8 +63,8 @@
       "url": "https://news.google.com/rss/search?q=%22%3DLOVE%22%20OR%20%22%EF%BC%9DLOVE%22%20OR%20%22%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%A9%E3%83%96%22%20OR%20%22%E3%82%A4%E3%82%B3%E3%83%A9%E3%83%96%22&hl=ja&gl=JP&ceid=JP:ja",
       "ok": true,
       "fetched": 100,
-      "matched": 28,
-      "skipped": 72,
+      "matched": 32,
+      "skipped": 68,
       "error": ""
     },
     {
@@ -73,8 +73,8 @@
       "url": "https://news.google.com/rss/search?q=%22%E2%89%A0ME%22%20OR%20%22%E3%83%8E%E3%83%83%E3%83%88%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%9F%E3%83%BC%22%20OR%20%22%E3%83%8E%E3%82%A4%E3%83%9F%E3%83%BC%22&hl=ja&gl=JP&ceid=JP:ja",
       "ok": true,
       "fetched": 100,
-      "matched": 58,
-      "skipped": 42,
+      "matched": 57,
+      "skipped": 43,
       "error": ""
     },
     {
@@ -83,19 +83,19 @@
       "url": "https://news.google.com/rss/search?q=%22%E2%89%92JOY%22%20OR%20%22%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A7%E3%82%A4%22%20OR%20%22%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A4%22&hl=ja&gl=JP&ceid=JP:ja",
       "ok": true,
       "fetched": 100,
-      "matched": 56,
-      "skipped": 44,
+      "matched": 57,
+      "skipped": 43,
       "error": ""
     },
     {
       "id": "google-news-sashihara",
       "name": "Googleニュース: 指原莉乃",
       "url": "https://news.google.com/rss/search?q=%22%E6%8C%87%E5%8E%9F%E8%8E%89%E4%B9%83%22%20OR%20%22%E6%8C%87%E5%8E%9F%20%E8%8E%89%E4%B9%83%22&hl=ja&gl=JP&ceid=JP:ja",
-      "ok": true,
-      "fetched": 102,
-      "matched": 67,
-      "skipped": 35,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "skipped": 0,
+      "error": "HTTP 429"
     }
   ]
 }
